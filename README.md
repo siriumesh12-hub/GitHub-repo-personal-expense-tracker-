@@ -57,4 +57,4 @@ Team Information
 - Siri N U (4RA25CI048)
 - Pragathi A P (4RA25CI035)
 - Prakruthi D (4RA25CI036)
-- Sindhu G (Lateral Entry)
+- Sindhu G S(Lateral Entry)
