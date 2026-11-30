@@ -48,5 +48,13 @@ Team Information
    Software Based Application 
 3.Department
    Computer Science and engineering (Artificial intelligence and machine learning)
+
 4.College:
-    Rajeev Institute of technology 
+    Rajeev Institute of technology,Hassan
+5.Team Name:
+   (SP)^2-Union
+6.Team members:
+    •Siri N U(4RA25CIO48)
+    •Pragathi A P(4RA25CIO35)
+    •Prakruthi D(4RA25CIO36)
+    •Sindhu G(Lateral entry)
