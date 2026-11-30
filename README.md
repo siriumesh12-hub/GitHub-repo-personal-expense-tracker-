@@ -39,3 +39,14 @@ This project was created to practice Python programming concepts such as functio
 Conclusion
 
 The Personal Expense Tracker is a beginner-friendly project that demonstrates how Python can be used to build a practical application for managing daily expenses. It can be improved in the future by adding monthly reports, graphical charts, and budget tracking.
+
+Team Information 
+
+1.Project title:
+   Personal expense tracker 
+2.Project Type:
+   Software Based Application 
+3.Department
+   Computer Science and engineering (Artificial intelligence and machine learning)
+4.College:
+    Rajeev Institute of technology 
