@@ -46,10 +46,10 @@ Team Information
    Personal expense tracker 
 2.Project Type:
    Software Based Application 
-3.Department
-   Computer Science and engineering(Artificial intelligence and machine learning)
+3.Department:
+   CSE(AI&ML)
 4.College:
-    Rajeev Institute of technology,Hassan
+    Rajeev Institute of technology,Hassan. 
 5.Team Name:
    (SP)^2-Union
 6.Team members:             
