@@ -40,20 +40,21 @@ Conclusion
 
 The Personal Expense Tracker is a beginner-friendly project that demonstrates how Python can be used to build a practical application for managing daily expenses. It can be improved in the future by adding monthly reports, graphical charts, and budget tracking.
 
-Team Information 
+Team Information
 
-1.Project title:
-   Personal expense tracker 
-2.Project Type:
-   Software Based Application 
-3.Department:
-   CSE(AI&ML)
-4.College:
-    Rajeev Institute of technology,Hassan. 
-5.Team Name:
-   (SP)^2-Union
-6.Team members:             
-    •Siri N U(4RA25CIO48)
-    •Pragathi A P(4RA25CIO35)
-    •Prakruthi D(4RA25CIO36)
-    •Sindhu G(Lateral entry)
+1. Project Title: Personal Expense Tracker
+
+2. Project Type: Software-Based Application
+
+3. Department: Computer Science and Engineering (AI & ML)
+
+4. College: Rajeev Institute of Technology, Hassan
+
+5. Team Name: (SP)²-Union
+
+6. Team Members:
+
+- Siri N U (4RA25CI048)
+- Pragathi A P (4RA25CI035)
+- Prakruthi D (4RA25CI036)
+- Sindhu G (Lateral Entry)
